@@ -1,8 +1,819 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-06T21:00:00.000Z",
+  "updated_at": "2026-11-15T16:13:51.546Z",
   "source": "SoldComps",
   "records": [
+    {
+      "item_id": "206685054349",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3650,
+      "sold_at": "2026-11-14",
+      "title": "POKEMON EVOLVING SKIES SECRET FULL ART UMBREON VMAX PSA 10 MOONBREON 215/203",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 5.65,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/206685054349",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "128116462482",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 4000,
+      "sold_at": "2026-11-14",
+      "title": "Umbreon VMAX 215/203 Alt Art Evolving Skies Pokemon Moonbreon PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 8,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/128116462482",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "206682391602",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3272.6,
+      "sold_at": "2026-11-14",
+      "title": "2021 POKEMON SWSH EVOLVING SKIES #215/203 UMBREON VMAX SECRET ALT ART PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 31.53,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/206682391602",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "206681748210",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3188.51,
+      "sold_at": "2026-11-14",
+      "title": "2021 POKEMON SWSH EVOLVING SKIES #215/203 UMBREON VMAX SECRET ALT ART PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 31.53,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/206681748210",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "407353669274",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3585,
+      "sold_at": "2026-11-13",
+      "title": "Pokemon 2021 Umbreon VMAX 215/203 Alt Art Evolving Skies GEM MINT PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 0,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/407353669274",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "960154048208",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3118.43,
+      "sold_at": "2026-11-11",
+      "title": "2021 Pokémon SWSH Evolving Skies Secret Full Art Umbreon VMAX #215/203 PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 10.5,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/960154048208",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "960155718580",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3293.62,
+      "sold_at": "2026-11-11",
+      "title": "2021 Pokemon SWSH07: Evolving Skies Secret FA Umbreon VMAX PSA 10 #215/203",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 10.5,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/960155718580",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "407341027823",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3150,
+      "sold_at": "2026-11-11",
+      "title": "Pokemon 2021 Umbreon VMAX 215/203 Alt Art Evolving Skies GEM MINT PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 6.99,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/407341027823",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "940059907593",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3601,
+      "sold_at": "2026-11-09",
+      "title": "UMBREON VMAX 2021 POKEMON EVOLVING SKIES 215/203 SEC RARE HOLO FA PSA 10 Q1048",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 6,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/940059907593",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "880062855559",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3800,
+      "sold_at": "2026-11-08",
+      "title": "PSA 10 - 2021 Pokemon SWSH Evolving Skies Umbreon VMAX #215/203 GEM MINT",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 0,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/880062855559",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "267837470512",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3962.88,
+      "sold_at": "2026-11-08",
+      "title": "Umbreon VMAX (Alternate Art Secret) 215/203 Swsh07: Evolving Skies Holo PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 37,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/267837470512",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "128172213564",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3351,
+      "sold_at": "2026-11-08",
+      "title": "2021 Pokemon SWSH Evolving Skies Umbreon VMAX #215/203 PSA 10 GEM MINT",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 4.99,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/128172213564",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "407332422122",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 4000,
+      "sold_at": "2026-11-08",
+      "title": "Pokemon 2021 Umbreon VMAX 215/203 Alt Art Evolving Skies GEM MINT PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 6.99,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/407332422122",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "407334233011",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3699,
+      "sold_at": "2026-11-08",
+      "title": "Pokemon 2021 Umbreon VMAX 215/203 Alt Art Evolving Skies GEM MINT PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 0,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/407334233011",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "168831069534",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3400,
+      "sold_at": "2026-11-08",
+      "title": "Pokemon 2022 SWSH11 Lost Origin Giratina V Alt Full Art Holo 186/196 PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 0,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/168831069534",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "giratina-v-186-196-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "lost-origin-186-english",
+          "variant_id_hint": "lost-origin-186-196-alt-art-holo-english",
+          "query": "Giratina V 186/196 Lost Origin \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "407326095941",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3475,
+      "sold_at": "2026-11-08",
+      "title": "Pokemon 2022 Giratina V 186/196 Alt Art Lost Origin GEM MINT PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 19.99,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/407326095941",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "giratina-v-186-196-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "lost-origin-186-english",
+          "variant_id_hint": "lost-origin-186-196-alt-art-holo-english",
+          "query": "Giratina V 186/196 Lost Origin \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "880076637907",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3999,
+      "sold_at": "2026-11-07",
+      "title": "PSA 10 GEM MINT Umbreon VMAX 215/203 Alt Art Evolving Skies Pokemon -  Moonbreon",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 0,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/880076637907",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "377615710272",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3250,
+      "sold_at": "2026-11-07",
+      "title": "2021 Pokemon SWSH Evolving Skies Umbreon VMAX #215/203 PSA 10 GEM MINT",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 4.99,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/377615710272",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "evolving-skies-215-english",
+          "variant_id_hint": "evolving-skies-215-203-alt-art-secret-holo-english",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "407345213798",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3200,
+      "sold_at": "2026-11-06",
+      "title": "Pokemon 2022 Giratina V 186/196 Alt Art Lost Origin GEM MINT PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 19.99,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/407345213798",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "giratina-v-186-196-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "lost-origin-186-english",
+          "variant_id_hint": "lost-origin-186-196-alt-art-holo-english",
+          "query": "Giratina V 186/196 Lost Origin \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "900054698564",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 830.3,
+      "sold_at": "2026-11-05",
+      "title": "Giratina V 186/196 Ultra Rare Lost Origin Pokemon Holo Near Mint",
+      "condition_label": "Pre-Owned",
+      "buying_format": "fixed_price",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 20,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/900054698564",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "giratina-v-186-196-raw-nm",
+          "target_grade_hint": "RAW",
+          "card_id_hint": "lost-origin-186-english",
+          "variant_id_hint": "lost-origin-186-196-alt-art-holo-english",
+          "query": "Giratina V 186/196 Lost Origin \"Near Mint\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "MARKETPLACE_CONDITION_NOT_NEW",
+        "RAW_REQUIRES_MANUAL_CONDITION_REVIEW",
+        "ALT_ART_VARIANT_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED",
+        "PSA10_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
+      "valuation_eligible": false
+    },
     {
       "item_id": "860111093667",
       "source": "eBay via SoldComps",
@@ -33,7 +844,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -42,6 +853,46 @@
         "ENGLISH_NOT_CONFIRMED"
       ],
       "quality_tier": "NEEDS_REVIEW",
+      "valuation_eligible": false
+    },
+    {
+      "item_id": "147656258290",
+      "source": "eBay via SoldComps",
+      "evidence_type": "DIRECT_TRANSACTION_CANDIDATE",
+      "marketplace": "eBay",
+      "currency": "USD",
+      "sold_price": 3201,
+      "sold_at": "2026-11-04",
+      "title": "Giratina V 186/196 Pokemon Lost Origin Alternate Art Holo PSA 10",
+      "condition_label": "New (Other)",
+      "buying_format": "auction",
+      "best_offer_accepted": false,
+      "best_offer_price_known": true,
+      "shipping": {
+        "value": 5.75,
+        "currency": "USD"
+      },
+      "url": "https://www.ebay.com/itm/147656258290",
+      "flags": [],
+      "matched_profiles": [
+        {
+          "profile_id": "giratina-v-186-196-psa10",
+          "target_grade_hint": "PSA10",
+          "card_id_hint": "lost-origin-186-english",
+          "variant_id_hint": "lost-origin-186-196-alt-art-holo-english",
+          "query": "Giratina V 186/196 Lost Origin \"PSA 10\" -lot -proxy",
+          "collected_at": "2026-11-15T16:13:51.546Z"
+        }
+      ],
+      "first_seen_at": "2026-11-15T16:13:51.546Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
+      "review_note": "Automated checks are triage only. Confirm exact printing, language, grade, condition, sale and accepted price manually.",
+      "review_flags": [
+        "LANGUAGE_NOT_CONFIRMED",
+        "ENGLISH_NOT_CONFIRMED"
+      ],
+      "quality_tier": "NEEDS_REVIEW",
+      "review_status": "PENDING",
       "valuation_eligible": false
     },
     {
@@ -116,7 +967,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -157,7 +1008,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -404,7 +1255,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -444,7 +1295,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -485,7 +1336,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -525,7 +1376,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -568,7 +1419,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -851,7 +1702,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -891,7 +1742,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -932,7 +1783,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -973,7 +1824,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -1017,7 +1868,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -1305,7 +2156,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -1345,7 +2196,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -1679,7 +2530,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -2168,7 +3019,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -2211,7 +3062,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -3879,7 +4730,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -3925,7 +4776,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -4169,7 +5020,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -4212,7 +5063,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -4256,7 +5107,7 @@
         }
       ],
       "first_seen_at": "2026-11-06T20:26:29.891Z",
-      "last_seen_at": "2026-11-06T20:26:29.891Z",
+      "last_seen_at": "2026-11-15T16:13:51.546Z",
       "review_status": "PENDING",
       "review_note": "Automated triage only. Manual verification required before acceptance.",
       "review_flags": [
@@ -4398,6 +5249,89 @@
       ],
       "credits_charged": 193,
       "note": "Search matches only; all entries require manual review before import."
+    },
+    {
+      "run_at": "2026-11-15T16:13:51.546Z",
+      "month": "2026-11",
+      "site": "EBAY_US",
+      "limit_per_search": 50,
+      "status": "completed",
+      "searches": [
+        {
+          "profile_id": "umbreon-vmax-215-203-psa10",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"PSA 10\" -lot -proxy",
+          "count": 16,
+          "returned": 16,
+          "credits_charged": 36,
+          "credits_remaining_reported": 1964,
+          "stats": {
+            "median": 3593,
+            "p25": 3266.95,
+            "p75": 3840.72,
+            "min": 3118.43,
+            "max": 4000,
+            "excluded": 0,
+            "currency": "USD"
+          },
+          "status": "success"
+        },
+        {
+          "profile_id": "umbreon-vmax-215-203-raw-nm",
+          "query": "Umbreon VMAX 215/203 Evolving Skies \"Near Mint\" -lot -proxy",
+          "count": 2,
+          "returned": 2,
+          "credits_charged": 22,
+          "credits_remaining_reported": 1942,
+          "stats": {
+            "median": 1775,
+            "p25": 1737.5,
+            "p75": 1812.5,
+            "min": 1700,
+            "max": 1850,
+            "excluded": 0,
+            "currency": "USD"
+          },
+          "status": "success"
+        },
+        {
+          "profile_id": "giratina-v-186-196-psa10",
+          "query": "Giratina V 186/196 Lost Origin \"PSA 10\" -lot -proxy",
+          "count": 16,
+          "returned": 16,
+          "credits_charged": 36,
+          "credits_remaining_reported": 1906,
+          "stats": {
+            "median": 3250,
+            "p25": 3050,
+            "p75": 3418.75,
+            "min": 3000,
+            "max": 3699.91,
+            "excluded": 4,
+            "currency": "USD"
+          },
+          "status": "success"
+        },
+        {
+          "profile_id": "giratina-v-186-196-raw-nm",
+          "query": "Giratina V 186/196 Lost Origin \"Near Mint\" -lot -proxy",
+          "count": 10,
+          "returned": 10,
+          "credits_charged": 30,
+          "credits_remaining_reported": 1876,
+          "stats": {
+            "median": 840.15,
+            "p25": 743.82,
+            "p75": 853.52,
+            "min": 710,
+            "max": 909.99,
+            "excluded": 4,
+            "currency": "USD"
+          },
+          "status": "success"
+        }
+      ],
+      "credits_charged": 124,
+      "note": "Strict English PSA 10 matches may be auto-accepted; ambiguous and RAW results remain in manual review."
     }
   ],
   "policy": "Search matches are pending manual review. Never use as accepted market observations until exact identity, grade, condition, price and sale validity are confirmed.",
