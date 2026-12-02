@@ -1,8 +1,8 @@
 {
-  "month": "2026-11",
-  "automation_charged": 317,
-  "runs": 2,
-  "searches": 8,
-  "last_run_at": "2026-11-15T16:13:51.546Z",
-  "last_reported_free_remaining": 1876
+  "month": "2026-12",
+  "automation_charged": 142,
+  "runs": 1,
+  "searches": 4,
+  "last_run_at": "2026-12-02T06:46:00.885Z",
+  "last_reported_free_remaining": 1858
 }
